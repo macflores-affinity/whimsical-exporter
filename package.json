@@ -36,7 +36,7 @@
   },
   "dependencies": {
     "inquirer": "^8.2.5",
-    "puppeteer": "^19.6.2",
+    "puppeteer": "^25.0.4",
     "puppeteer-extra": "^3.3.4",
     "puppeteer-extra-plugin-stealth": "^2.11.1",
     "validator": "^13.7.0"
